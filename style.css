@@ -24,7 +24,15 @@ h1 {
 .booking-nav {
     display: flex;
     justify-content: center;
+    align-items: center;
+    gap: 12px;
     padding: 20px;
+}
+
+.admin-link {
+    color: #aa336c;
+    font-size: 1.05rem;
+    font-weight: 700;
 }
 
 .appointment-button {
@@ -173,6 +181,81 @@ p {
     margin: 8px 0;
 }
 
+.admin-page {
+    max-width: 900px;
+}
+
+.admin-nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 0;
+}
+
+.admin-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.admin-summary div {
+    display: grid;
+    gap: 4px;
+    background: white;
+    border: 2px solid #ffd0e4;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.admin-summary strong {
+    color: #cf3180;
+    font-size: 2.5rem;
+}
+
+.appointments-list {
+    display: grid;
+    gap: 16px;
+}
+
+.appointment-card {
+    display: grid;
+    grid-template-columns: 1fr 180px;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    border: 2px solid #ffd0e4;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.appointment-card h3 {
+    margin: 0 0 8px;
+}
+
+.appointment-card p {
+    margin: 4px 0;
+    text-align: left;
+}
+
+.appointment-status {
+    display: grid;
+    gap: 8px;
+    font-weight: 700;
+}
+
+.appointment-status select {
+    border: 2px solid #e9bacd;
+    border-radius: 12px;
+    padding: 10px;
+    font: inherit;
+}
+
+.admin-status,
+.empty-state {
+    min-height: 24px;
+}
+
 @media (max-width: 700px) {
     h1 {
         padding: 28px 16px;
@@ -190,5 +273,15 @@ p {
 
     .booking-form {
         padding: 20px;
+    }
+
+    .admin-nav,
+    .booking-nav {
+        flex-direction: column;
+    }
+
+    .admin-summary,
+    .appointment-card {
+        grid-template-columns: 1fr;
     }
 }

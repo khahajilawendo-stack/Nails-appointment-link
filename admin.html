@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments - Nails by Wendo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Appointment Notifications</h1>
+    <main class="admin-page">
+        <nav class="admin-nav" aria-label="Admin navigation">
+            <a class="appointment-button" href="index.html">Back to website</a>
+            <button class="appointment-button" id="enable-notifications" type="button">Enable notifications</button>
+        </nav>
+
+        <section class="admin-summary" aria-label="Appointment summary">
+            <div><strong id="pending-count">0</strong><span>Pending</span></div>
+            <div><strong id="total-count">0</strong><span>Total</span></div>
+        </section>
+
+        <section class="appointments-section" aria-labelledby="appointments-title">
+            <h2 id="appointments-title">People with appointments</h2>
+            <p id="admin-status" class="admin-status" role="status" aria-live="polite"></p>
+            <div id="appointments-list" class="appointments-list"></div>
+        </section>
+    </main>
+    <script src="admin.js" defer></script>
+</body>
+</html>

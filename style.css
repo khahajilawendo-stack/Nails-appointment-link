@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff5f8;
+    color: #311824;
+    line-height: 1.6;
+}
+
+h1 {
+    background: linear-gradient(135deg, #cf3180, #ef69a8);
+    color: white;
+    text-align: center;
+    padding: 38px 20px;
+    margin: 0;
+    font-size: clamp(2.5rem, 7vw, 4.75rem);
+    line-height: 1.05;
+    letter-spacing: 1px;
+}
+
+.booking-nav {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.appointment-button {
+    display: inline-block;
+    background-color: #25a86b;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.appointment-button:hover {
+    background-color: #188a54;
+    transform: translateY(-2px);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(180px, 1fr));
+    gap: 16px;
+    width: min(1120px, calc(100% - 32px));
+    margin: 10px auto 35px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(49, 24, 36, 0.18);
+    transition: transform 0.25s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+section {
+    width: min(1120px, calc(100% - 32px));
+    margin-inline: auto;
+}
+
+h2 {
+    color: #d72f80;
+    text-align: center;
+    margin: 42px 0 18px;
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    line-height: 1.15;
+}
+
+h3 {
+    color: #aa336c;
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+p {
+    text-align: center;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    border: 2px solid #ffd0e4;
+    border-radius: 24px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(207, 49, 128, 0.08);
+}
+
+.service-card h3,
+.service-card p {
+    margin: 8px 0;
+}
+
+.booking {
+    padding: 10px 0 45px;
+}
+
+.booking-form {
+    display: grid;
+    gap: 18px;
+    width: min(620px, 100%);
+    margin: 24px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(49, 24, 36, 0.12);
+}
+
+.booking-form label,
+.booking-fixed-contact {
+    display: grid;
+    gap: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.booking-form input,
+.booking-form select {
+    width: 100%;
+    border: 2px solid #e9bacd;
+    border-radius: 12px;
+    padding: 13px 14px;
+    font: inherit;
+    background: #fff;
+}
+
+.booking-fixed-contact a {
+    color: #b52670;
+    font-size: 1.35rem;
+}
+
+.booking-submit {
+    width: 100%;
+}
+
+.booking-status,
+.payment-instructions,
+.booking-contact {
+    width: min(620px, 100%);
+    margin-inline: auto;
+}
+
+.payment-instructions {
+    border-radius: 20px;
+    background: #ffe1ed;
+    padding: 18px 24px;
+}
+
+.payment-instructions h3 {
+    text-align: center;
+    margin: 8px 0;
+}
+
+@media (max-width: 700px) {
+    h1 {
+        padding: 28px 16px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(7, 240px);
+        width: 100%;
+        padding-inline: 16px;
+    }
+
+    .service-list {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-form {
+        padding: 20px;
+    }
+}

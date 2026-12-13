@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nails by Wendo Bravin.K</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Nails by Wendo Bravin.K</h1>
+    <nav class="booking-nav" aria-label="Main navigation">
+        <a class="appointment-button" href="#booking">Make an Appointment</a>
+    </nav>
+    <section class="gallery" aria-label="Nail design gallery">
+        <img src="image/nails 1.jpeg" alt="Nail design 1">
+        <img src="image/nails 2.jpeg" alt="Nail design 2">
+        <img src="image/nails 3.jpeg" alt="Nail design 3">
+        <img src="image/nails 4.jpeg" alt="Nail design 4">
+        <img src="image/nails 5.jpeg" alt="Nail design 5">
+        <img src="image/nails 6.jpeg" alt="Nail design 6">
+        <img src="image/nails 7.jpeg" alt="Nail design 7">
+    </section>
+    <section class="welcome">
+        <h2>Beautiful Nails, Made for You</h2>
+        <p>Welcome to my nail services website.</p>
+    </section>
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="service-list">
+            <article class="service-card">
+                <h3>Stick-ons</h3>
+                <p>KES 500</p>
+            </article>
+            <article class="service-card">
+                <h3>Gel Nails</h3>
+                <p>KES 200</p>
+            </article>
+        </div>
+    </section>
+    <section class="location" aria-labelledby="location-title">
+        <h2 id="location-title">Visit Us</h2>
+        <p>Maseno, Nyawita</p>
+    </section>
+    <section class="booking" id="booking">
+        <h2>Book an Appointment</h2>
+        <p>Send your preferred service, date, and time. Your appointment is confirmed when we reply on WhatsApp.</p>
+        <form class="booking-form" id="booking-form">
+            <label>
+                Your name
+                <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <div class="booking-fixed-contact">
+                <span>WhatsApp / M-Pesa contact</span>
+                <a href="https://wa.me/254757572701" target="_blank" rel="noopener noreferrer">0757572701</a>
+            </div>
+            <label>
+                Service
+                <select name="service" required>
+                    <option value="Stick-ons" data-price="500">Stick-ons - KES 500</option>
+                    <option value="Gel Nails" data-price="200">Gel Nails - KES 200</option>
+                </select>
+            </label>
+            <label>
+                Preferred date
+                <input type="date" name="date" id="booking-date" required>
+            </label>
+            <label>
+                Preferred time
+                <input type="time" name="time" required>
+            </label>
+            <button class="appointment-button booking-submit" type="submit">Send booking request on WhatsApp</button>
+        </form>
+        <p class="booking-status" id="booking-status" role="status" aria-live="polite" hidden>
+            Thank you for your appointment request. Tap Send in WhatsApp to submit it, and we will confirm your appointment there.
+        </p>
+        <aside class="payment-instructions" aria-labelledby="payment-title">
+            <h3 id="payment-title">M-Pesa payment</h3>
+            <p>Pay after your appointment using M-Pesa Pochi Wallet to <strong>0757572701</strong>.</p>
+            <p>Stick-ons: KES 500 · Gel Nails: KES 200</p>
+        </aside>
+        <p class="booking-contact">Need help? <a href="tel:+254798557384">Call 0798 557 384</a></p>
+    </section>
+    <script src="script.js" defer></script>
+</body>
+</html>
